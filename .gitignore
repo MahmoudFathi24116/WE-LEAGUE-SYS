@@ -12,6 +12,43 @@ dist
 dist-ssr
 *.local
 
+# Local environment files and secrets
+.env
+.env.*
+*.env
+*.env.*
+
+# Sensitive local data and generated credentials
+scripts/generated-credentials/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.sqlite
+*.sqlite3
+*.db
+
+# Development-only database schema and migrations (not deployed to Vercel)
+db.sql
+migrations/
+
+# Python local-use artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local credential and key names
+service-role*
+supabase-key*
+credentials*.json
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
@@ -22,3 +59,4 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
